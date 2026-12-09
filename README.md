@@ -122,7 +122,12 @@ src/
 
 ## Reflexión y Aprendizajes
 
-- **Habilidades desarrolladas:** [Explicar qué aprendiste al integrar Java Swing, JDBC y PostgreSQL].
-- **Qué funcionó bien:** [Describir una decisión o funcionalidad que dio buenos resultados].
-- **Qué se podría mejorar:** [Describir una dificultad real y cómo la resolverías].
-- **Conceptos clave aplicados de la materia:** [Relacionar el proyecto con los temas estudiados].
+- **Habilidades desarrolladas:** Aprendí a conectar una aplicación Java con PostgreSQL mediante JDBC y a realizar operaciones de consulta, registro y actualización desde una interfaz gráfica. También reforcé el diseño de tablas y las relaciones entre entidades.
+
+- **Qué funcionó bien:** Organizar la información en tablas relacionadas permitió gestionar usuarios, mascotas, alojamientos y reservas. Las funciones y los triggers ayudaron a aplicar reglas y validar la información en la base de datos.
+
+- **Qué se podría mejorar:** Mejoraría la separación entre la interfaz gráfica y las consultas SQL para facilitar el mantenimiento. También incorporaría pruebas y datos ficticios iniciales para comprobar el funcionamiento del sistema en otra computadora.
+
+- **Conceptos clave aplicados de la materia:** Apliqué el modelo relacional, claves primarias y foráneas, restricciones de integridad y consultas SQL. Utilicé funciones, triggers y transacciones para gestionar operaciones relacionadas con las reservas y los pagos.
+
+- **Aprendizaje sobre respaldos:** Aprendí a diferenciar un respaldo completo de uno que contiene únicamente la estructura y a preparar una versión sin registros personales para compartir el proyecto.
