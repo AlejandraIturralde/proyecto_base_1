@@ -1,6 +1,6 @@
 # Pet Home Boarding — Sistema de alojamiento para mascotas
 
-Materia: [Nombre exacto de la materia] | Periodo: [YYYY-N] | Estado: [Completado / En desarrollo]
+Materia: Base de Datos 1 | Periodo: [2026-1] | Estado: Completado
 
 Aplicación de escritorio para gestionar el alojamiento y cuidado de mascotas. Integra una interfaz gráfica desarrollada en Java Swing con una base de datos PostgreSQL y dispone de paneles para usuarios, cuidadores y administradores.
 
@@ -92,15 +92,6 @@ src/
 ├── sesion/       # Gestión de la sesión
 └── vista/        # Pantallas y generación de PDF
 ```
-
-## Métricas de Progreso
-
-| Indicador | Valor |
-|---|---|
-| Commits totales | [Consultar en GitHub] |
-| Issues / PRs fusionados | [Completar] |
-| Cobertura de pruebas | No medida |
-| Última actualización | [YYYY-MM-DD] |
 
 ## Reflexión y Aprendizajes
 
