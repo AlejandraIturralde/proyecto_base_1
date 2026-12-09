@@ -78,7 +78,34 @@ El código incluye las siguientes funcionalidades, pendientes de documentar con 
    src/principal/Main.java
    ```
 
-**Pendiente de documentación:** incorporar el script o respaldo de la base de datos y detallar su restauración. No se encontró un archivo SQL en la carpeta local revisada. Crear una base vacía no es suficiente, porque el sistema utiliza tablas y funciones SQL específicas.
+### Restauración de la base de datos
+
+El respaldo SQL incluye las tablas, funciones, triggers y datos necesarios para la aplicación.
+
+**Requisito:** PostgreSQL 18, con las herramientas `createdb` y `psql` disponibles en CMD.
+
+1. Desde la carpeta del repositorio, crear una base de datos vacía:
+
+   ```cmd
+   createdb -U postgres hotel_mascotas
+   ```
+
+2. Restaurar el respaldo:
+
+   ```cmd
+   psql -U postgres -d hotel_mascotas -v ON_ERROR_STOP=1 -f "database\hotel_mascotas.sql"
+   ```
+
+3. En `src/conexion/ConexionBD.java`, configurar la conexión:
+
+   ```text
+   URL: jdbc:postgresql://localhost:5432/hotel_mascotas
+   Usuario: tu usuario de PostgreSQL
+   Contraseña: tu contraseña de PostgreSQL
+   ```
+
+4. Ejecutar `src/principal/Main.java`.
+
 
 ## Estructura del proyecto
 
