@@ -7,8 +7,8 @@ Aplicación de escritorio para gestionar el alojamiento y cuidado de mascotas. I
 ## Equipo de trabajo
 
 - [Alejandra Iturralde](https://github.com/AlejandraIturralde)
-- [Agregar los demás integrantes, si corresponde]
-
+- [Nathaly Ycaza](https://github.com/NathalyYcaza)
+- [Juan Araujo](https://github.com/Juan04A)
 ## Capturas / Demo
 
 Pendiente: agregar capturas de la pantalla principal y de los paneles de usuario, cuidador y administrador en `docs/screenshots/`.
