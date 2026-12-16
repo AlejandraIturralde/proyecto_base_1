@@ -302,7 +302,7 @@ jdbc:postgresql://localhost:5432/hotel_mascotas
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 14 |
+| Commits totales | 15 |
 | Issues cerrados / PRs fusionados | 0/0 |
 | Cobertura de pruebas | No medida |
 | Última actualización | 2026-09-08 |
@@ -336,7 +336,9 @@ Comprobar la restauración del archivo SQL y la ejecución completa en una base 
 ## Equipo de trabajo
 
 - [Alejandra Iturralde](https://github.com/AlejandraIturralde)
-
+- [Nathaly Ycaza](https://github.com/NathalyYcaza)
+- [Juan Araujo](https://github.com/Juan04A)
+- [Jerissel Sanchez](https://github.com/jerisselsanchez)
 ---
 
 <div align="center">
