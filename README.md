@@ -10,6 +10,7 @@ Aplicación de escritorio para gestionar el alojamiento y cuidado de mascotas. I
 - [Nathaly Ycaza](https://github.com/NathalyYcaza)
 - [Juan Araujo](https://github.com/Juan04A)
 - [Jerissel Sanchez](https://github.com/jerisselsanchez)
+  
 ## Capturas / Demo
 
 Recorrido por las principales funcionalidades de Pet Home Boarding y sus tres perfiles de acceso: usuario, cuidador y administrador.
@@ -230,6 +231,14 @@ src/
 ├── sesion/       # Gestión de la sesión
 └── vista/        # Pantallas y generación de PDF
 ```
+## Métricas de Progreso
+
+| Indicador | Valor |
+|---|---|
+| Commits totales | 13 |
+| Issues cerrados / PRs fusionados | 0/0 |
+| Cobertura de pruebas | No medida |
+| Última actualización | 2026-12-15 |
 
 ## Reflexión y Aprendizajes
 
