@@ -12,7 +12,117 @@ Aplicación de escritorio para gestionar el alojamiento y cuidado de mascotas. I
 - [Jerissel Sanchez](https://github.com/jerisselsanchez)
 ## Capturas / Demo
 
-Pendiente: agregar capturas de la pantalla principal y de los paneles de usuario, cuidador y administrador en `docs/screenshots/`.
+Recorrido por las principales funcionalidades de Pet Home Boarding y sus tres perfiles de acceso: usuario, cuidador y administrador.
+
+### 🐾 Experiencia del usuario
+
+#### Detalle del alojamiento
+
+Consulta de fotografías, precio por noche, capacidad, características y datos del cuidador.
+
+<p align="center">
+  <a href="screenshots/detalle-alojamiento.png">
+    <img src="screenshots/detalle-alojamiento.png"
+         alt="Detalle del alojamiento"
+         width="800">
+  </a>
+</p>
+
+#### Creación de una reserva
+
+Selección de fechas, instrucciones para el cuidador y confirmación de la solicitud.
+
+<p align="center">
+  <a href="screenshots/crear-reserva.png">
+    <img src="screenshots/crear-reserva.png"
+         alt="Formulario y confirmación de reserva"
+         width="800">
+  </a>
+</p>
+
+#### Seguimiento de reservas
+
+Consulta del estado de las estadías, pagos pendientes y opciones para preparar la estancia de la mascota.
+
+<p align="center">
+  <a href="screenshots/reservas-usuario.png">
+    <img src="screenshots/reservas-usuario.png"
+         alt="Reservas desde el perfil de usuario"
+         width="800">
+  </a>
+</p>
+
+---
+
+### 🏡 Panel del cuidador
+
+#### Gestión de reservas
+
+Seguimiento de reservas aceptadas, en curso y finalizadas, con información de hospedaje, transporte y pagos.
+
+<p align="center">
+  <a href="screenshots/reservas-cuidador.png">
+    <img src="screenshots/reservas-cuidador.png"
+         alt="Gestión de reservas del cuidador"
+         width="800">
+  </a>
+</p>
+
+---
+
+### 📊 Panel de administración
+
+#### Dashboard general
+
+Vista de indicadores sobre ingresos, reservas, cuidadores, alojamientos y usuarios.
+
+<p align="center">
+  <a href="screenshots/dashboard-administrador.png">
+    <img src="screenshots/dashboard-administrador.png"
+         alt="Dashboard general del administrador"
+         width="800">
+  </a>
+</p>
+
+#### Evolución de ingresos y demanda
+
+Visualización de ingresos aprobados y solicitudes de reserva a lo largo del tiempo.
+
+<p align="center">
+  <a href="screenshots/graficos-ingresos.png">
+    <img src="screenshots/graficos-ingresos.png"
+         alt="Gráficos de evolución de ingresos y demanda"
+         width="800">
+  </a>
+</p>
+
+#### Distribución de estados
+
+Gráficos sobre el estado de las reservas y las solicitudes de cuidadores.
+
+<p align="center">
+  <a href="screenshots/estadisticas-reservas.png">
+    <img src="screenshots/estadisticas-reservas.png"
+         alt="Estadísticas de reservas y solicitudes"
+         width="800">
+  </a>
+</p>
+
+#### Reportes administrativos
+
+Consulta de reportes mensuales y generales, selección de periodo y exportación a PDF.
+
+<p align="center">
+  <a href="screenshots/reportes-administrativos.png">
+    <img src="screenshots/reportes-administrativos.png"
+         alt="Generación de reportes administrativos"
+         width="800">
+  </a>
+</p>
+
+---
+
+*Haz clic en cualquier captura para abrirla en tamaño completo.*
 
 La aplicación se ejecuta localmente como programa de escritorio.
 
