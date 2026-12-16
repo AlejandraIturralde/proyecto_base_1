@@ -1,253 +1,348 @@
-# Pet Home Boarding — Sistema de alojamiento para mascotas
+<div align="center">
 
-Materia: Base de Datos 1 | Periodo: [2026-1] | Estado: Completado
+# 🐾 Pet Home Boarding
 
-Aplicación de escritorio para gestionar el alojamiento y cuidado de mascotas. Integra una interfaz gráfica desarrollada en Java Swing con una base de datos PostgreSQL y dispone de paneles para usuarios, cuidadores y administradores.
+### Sistema de alojamiento y cuidado de mascotas
 
-## Equipo de trabajo
+Una aplicación de escritorio que conecta a propietarios y cuidadores para organizar la estancia de sus mascotas.
 
-- [Alejandra Iturralde](https://github.com/AlejandraIturralde)
-- [Nathaly Ycaza](https://github.com/NathalyYcaza)
-- [Juan Araujo](https://github.com/Juan04A)
-- [Jerissel Sanchez](https://github.com/jerisselsanchez)
-  
-## Capturas / Demo
+**`Java` · `Swing` · `PostgreSQL` · `JDBC`**
 
-Recorrido por las principales funcionalidades de Pet Home Boarding y sus tres perfiles de acceso: usuario, cuidador y administrador.
+[Presentación](#presentación) · [Galería](#galería) · [Instalación](#instalación) · [aprendizajes](#aprendizajes)
+
+</div>
+
+---
+
+## Presentación
+
+Proyecto académico de **Bases de Datos I** para gestionar mascotas, alojamientos, reservas y pagos mediante una aplicación Java conectada a PostgreSQL.
+
+El sistema dispone de tres perfiles de acceso:
+
+| 🐾 Usuario | 🏡 Cuidador | 📊 Administrador |
+|:---:|:---:|:---:|
+| Explora alojamientos y gestiona las reservas de sus mascotas. | Administra alojamientos y atiende las reservas recibidas. | Supervisa la plataforma, los pagos y los reportes. |
+
+| Materia | Periodo | Estado |
+|:---:|:---:|:---:|
+| Bases de Datos I | 2026-1 | Completado |
+
+### ¿Qué permite hacer?
+
+| Área | Funcionalidad |
+|---|---|
+| 👤 **Cuentas** | Registro, inicio de sesión y recuperación de contraseña. |
+| 🐕 **Mascotas** | Gestión de mascotas e información de cuidado. |
+| 🏡 **Alojamientos** | Consulta de características, precios y cuidadores. |
+| 📅 **Reservas** | Solicitud y seguimiento de las estadías. |
+| 💳 **Pagos** | Registro y seguimiento de pagos. |
+| 🚗 **Transporte** | Gestión del transporte asociado a las reservas. |
+| ⭐ **Reseñas** | Registro de valoraciones de las estadías. |
+| 📊 **Administración** | Indicadores, consultas y reportes en PDF. |
+
+## Galería
+
+<div align="center">
+
+### Una plataforma, tres experiencias
+
+Recorrido por las pantallas del usuario, cuidador y administrador.
+
+*Pulsa sobre cualquier captura para verla en tamaño completo.*
+
+</div>
 
 ### 🐾 Experiencia del usuario
 
-#### Detalle del alojamiento
+<table>
+  <tr>
+    <th width="50%" align="center">01 · Explorar un alojamiento</th>
+    <th width="50%" align="center">02 · Solicitar una reserva</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <br>
+      <a href="screenshots/detalle-alojamiento.png">
+        <img src="screenshots/detalle-alojamiento.png"
+             alt="Detalle de un alojamiento para mascotas"
+             width="420">
+      </a>
+      <br><br>
+      <strong>Conocer antes de reservar</strong>
+      <br>
+      <sub>Características, precio, capacidad y datos del cuidador.</sub>
+      <br><br>
+    </td>
+    <td align="center">
+      <br>
+      <a href="screenshots/crear-reserva.png">
+        <img src="screenshots/crear-reserva.png"
+             alt="Formulario y confirmación de una solicitud de reserva"
+             width="420">
+      </a>
+      <br><br>
+      <strong>Preparar la estancia</strong>
+      <br>
+      <sub>Selección de fechas e instrucciones para el cuidador.</sub>
+      <br><br>
+    </td>
+  </tr>
+</table>
 
-Consulta de fotografías, precio por noche, capacidad, características y datos del cuidador.
+### 📅 Seguimiento de las estadías
 
-<p align="center">
-  <a href="screenshots/detalle-alojamiento.png">
-    <img src="screenshots/detalle-alojamiento.png"
-         alt="Detalle del alojamiento"
-         width="800">
-  </a>
-</p>
+<table>
+  <tr>
+    <th width="50%" align="center">03 · Reservas del usuario</th>
+    <th width="50%" align="center">04 · Reservas del cuidador</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <br>
+      <a href="screenshots/reservas-usuario.png">
+        <img src="screenshots/reservas-usuario.png"
+             alt="Seguimiento de reservas desde el perfil de usuario"
+             width="420">
+      </a>
+      <br><br>
+      <strong>Todo sobre la reserva</strong>
+      <br>
+      <sub>Estado de la estadía, pagos y preparación de la estancia.</sub>
+      <br><br>
+    </td>
+    <td align="center">
+      <br>
+      <a href="screenshots/reservas-cuidador.png">
+        <img src="screenshots/reservas-cuidador.png"
+             alt="Gestión de reservas desde el perfil de cuidador"
+             width="420">
+      </a>
+      <br><br>
+      <strong>Organizar el cuidado</strong>
+      <br>
+      <sub>Consulta de reservas, importes y entrega de mascotas.</sub>
+      <br><br>
+    </td>
+  </tr>
+</table>
 
-#### Creación de una reserva
+### 📊 Administración y análisis
 
-Selección de fechas, instrucciones para el cuidador y confirmación de la solicitud.
+<div align="center">
 
-<p align="center">
-  <a href="screenshots/crear-reserva.png">
-    <img src="screenshots/crear-reserva.png"
-         alt="Formulario y confirmación de reserva"
-         width="800">
-  </a>
-</p>
+#### 05 · Dashboard general
 
-#### Seguimiento de reservas
+Indicadores de ingresos, reservas, cuidadores, alojamientos y usuarios.
 
-Consulta del estado de las estadías, pagos pendientes y opciones para preparar la estancia de la mascota.
+<a href="screenshots/dashboard-administrador.png">
+  <img src="screenshots/dashboard-administrador.png"
+       alt="Dashboard general del administrador"
+       width="850">
+</a>
 
-<p align="center">
-  <a href="screenshots/reservas-usuario.png">
-    <img src="screenshots/reservas-usuario.png"
-         alt="Reservas desde el perfil de usuario"
-         width="800">
-  </a>
-</p>
+</div>
+
+<br>
+
+<table>
+  <tr>
+    <th width="50%" align="center">06 · Evolución del negocio</th>
+    <th width="50%" align="center">07 · Distribución de estados</th>
+  </tr>
+  <tr>
+    <td align="center">
+      <br>
+      <a href="screenshots/graficos-ingresos.png">
+        <img src="screenshots/graficos-ingresos.png"
+             alt="Gráficos de ingresos y demanda de reservas"
+             width="420">
+      </a>
+      <br><br>
+      <strong>Ingresos y demanda</strong>
+      <br>
+      <sub>Visualización del comportamiento de la plataforma en el tiempo.</sub>
+      <br><br>
+    </td>
+    <td align="center">
+      <br>
+      <a href="screenshots/estadisticas-reservas.png">
+        <img src="screenshots/estadisticas-reservas.png"
+             alt="Distribución de estados de reservas y solicitudes"
+             width="420">
+      </a>
+      <br><br>
+      <strong>Estado de las operaciones</strong>
+      <br>
+      <sub>Distribución de reservas y solicitudes de cuidadores.</sub>
+      <br><br>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+
+#### 08 · Reportes administrativos
+
+Consulta por periodo, información detallada y exportación a PDF.
+
+<a href="screenshots/reportes-administrativos.png">
+  <img src="screenshots/reportes-administrativos.png"
+       alt="Panel de generación de reportes administrativos"
+       width="850">
+</a>
+
+</div>
 
 ---
-
-### 🏡 Panel del cuidador
-
-#### Gestión de reservas
-
-Seguimiento de reservas aceptadas, en curso y finalizadas, con información de hospedaje, transporte y pagos.
-
-<p align="center">
-  <a href="screenshots/reservas-cuidador.png">
-    <img src="screenshots/reservas-cuidador.png"
-         alt="Gestión de reservas del cuidador"
-         width="800">
-  </a>
-</p>
-
----
-
-### 📊 Panel de administración
-
-#### Dashboard general
-
-Vista de indicadores sobre ingresos, reservas, cuidadores, alojamientos y usuarios.
-
-<p align="center">
-  <a href="screenshots/dashboard-administrador.png">
-    <img src="screenshots/dashboard-administrador.png"
-         alt="Dashboard general del administrador"
-         width="800">
-  </a>
-</p>
-
-#### Evolución de ingresos y demanda
-
-Visualización de ingresos aprobados y solicitudes de reserva a lo largo del tiempo.
-
-<p align="center">
-  <a href="screenshots/graficos-ingresos.png">
-    <img src="screenshots/graficos-ingresos.png"
-         alt="Gráficos de evolución de ingresos y demanda"
-         width="800">
-  </a>
-</p>
-
-#### Distribución de estados
-
-Gráficos sobre el estado de las reservas y las solicitudes de cuidadores.
-
-<p align="center">
-  <a href="screenshots/estadisticas-reservas.png">
-    <img src="screenshots/estadisticas-reservas.png"
-         alt="Estadísticas de reservas y solicitudes"
-         width="800">
-  </a>
-</p>
-
-#### Reportes administrativos
-
-Consulta de reportes mensuales y generales, selección de periodo y exportación a PDF.
-
-<p align="center">
-  <a href="screenshots/reportes-administrativos.png">
-    <img src="screenshots/reportes-administrativos.png"
-         alt="Generación de reportes administrativos"
-         width="800">
-  </a>
-</p>
-
----
-
-*Haz clic en cualquier captura para abrirla en tamaño completo.*
-
-La aplicación se ejecuta localmente como programa de escritorio.
-
-## Funcionalidad
-
-El código incluye las siguientes funcionalidades, pendientes de documentar con sus pruebas y enlaces a commits:
-
-- Registro, inicio de sesión y recuperación de contraseña.
-- Gestión de mascotas y su información de cuidado.
-- Consulta de alojamientos y gestión de reservas.
-- Registro de alimentación, medicación y accesorios por reserva.
-- Gestión de transporte asociado a las reservas.
-- Registro y seguimiento de pagos.
-- Registro de reseñas y contactos de emergencia.
-- Panel del cuidador para administrar alojamientos.
-- Panel de administración con reportes generales y mensuales.
-- Generación de reportes en PDF.
 
 ## Tecnologías
 
-- Java.
-- Java Swing y AWT para la interfaz gráfica.
-- PostgreSQL para la base de datos.
-- JDBC y controlador PostgreSQL 42.7.13.
-- IntelliJ IDEA como entorno de desarrollo.
-- Git y GitHub para control de versiones.
+| Tecnología | Uso en el proyecto |
+|---|---|
+| **Java** | Lógica de la aplicación. |
+| **Swing y AWT** | Interfaz gráfica de escritorio. |
+| **PostgreSQL** | Almacenamiento y gestión de información. |
+| **JDBC** | Conexión entre Java y PostgreSQL. |
+| **PL/pgSQL** | Funciones y triggers de la base de datos. |
+| **IntelliJ IDEA** | Entorno de desarrollo. |
+| **Git y GitHub** | Control de versiones y publicación del código. |
 
-## Ejecución
+## Instalación
 
 ### Requisitos
 
 - JDK configurado en el entorno de desarrollo. La configuración local revisada utiliza OpenJDK 26.
-- PostgreSQL instalado y en ejecución.
+- PostgreSQL 18.
+- pgAdmin o las herramientas de línea de comandos de PostgreSQL.
 - IntelliJ IDEA u otro entorno compatible con Java.
 - Controlador JDBC `postgresql-42.7.13.jar`.
-- Script o respaldo de la base de datos con las tablas y funciones utilizadas por la aplicación.
+- Archivo `database/hotel_mascotas.sql`.
 
-### Pasos
+### 1. Clonar el repositorio
 
-1. Clonar el repositorio:
+```bash
+git clone https://github.com/AlejandraIturralde/proyecto_base_1.git
+cd proyecto_base_1
+```
 
-   ```bash
-   git clone https://github.com/AlejandraIturralde/proyecto_base_1.git
-   cd proyecto_base_1
-   ```
+### 2. Preparar la base de datos
 
-2. Abrir la carpeta del proyecto en IntelliJ IDEA.
+El archivo `database/hotel_mascotas.sql` contiene la estructura de la base de datos: tablas, funciones, secuencias, restricciones y triggers.
 
-3. Configurar el JDK y marcar `src` como carpeta de código fuente.
+**El respaldo no incluye registros.** Para recorrer las funcionalidades será necesario registrar o preparar la información inicial requerida por el sistema.
 
-4. Agregar `postgresql-42.7.13.jar` como dependencia del módulo. Si existe una referencia a una ruta de otra computadora, reemplazarla por la ubicación local del archivo.
+Desde CMD, con las herramientas de PostgreSQL disponibles:
 
-5. Restaurar o ejecutar el script de la base de datos PostgreSQL.
+```cmd
+createdb -U postgres hotel_mascotas
+psql -U postgres -d hotel_mascotas -v ON_ERROR_STOP=1 -f "database\hotel_mascotas.sql"
+```
 
-6. Configurar la URL, el usuario y la contraseña de conexión en:
+La base de destino debe estar vacía.
 
-   ```text
-   src/conexion/ConexionBD.java
-   ```
+### 3. Configurar la conexión
 
-7. Ejecutar la clase principal:
+Abrir `src/conexion/ConexionBD.java` y ajustar la URL, el usuario y la contraseña según el entorno local.
 
-   ```text
-   src/principal/Main.java
-   ```
-
-### Restauración de la base de datos
-
-El respaldo SQL incluye las tablas, funciones, triggers y datos necesarios para la aplicación.
-
-**Requisito:** PostgreSQL 18, con las herramientas `createdb` y `psql` disponibles en CMD.
-
-1. Desde la carpeta del repositorio, crear una base de datos vacía:
-
-   ```cmd
-   createdb -U postgres hotel_mascotas
-   ```
-
-2. Restaurar el respaldo:
-
-   ```cmd
-   psql -U postgres -d hotel_mascotas -v ON_ERROR_STOP=1 -f "database\hotel_mascotas.sql"
-   ```
-
-3. En `src/conexion/ConexionBD.java`, configurar la conexión:
-
-   ```text
-   URL: jdbc:postgresql://localhost:5432/hotel_mascotas
-   Usuario: tu usuario de PostgreSQL
-   Contraseña: tu contraseña de PostgreSQL
-   ```
-
-4. Ejecutar `src/principal/Main.java`.
-
-
-## Estructura del proyecto
+Ejemplo de URL:
 
 ```text
-src/
-├── conexion/     # Conexión con PostgreSQL
-├── dao/          # Acceso a datos y servicio de correo
-├── imagenes/     # Recursos gráficos de alojamientos
-├── modelo/       # Clases del modelo
-├── principal/    # Punto de entrada de la aplicación
-├── sesion/       # Gestión de la sesión
-└── vista/        # Pantallas y generación de PDF
+jdbc:postgresql://localhost:5432/hotel_mascotas
 ```
+
+### 4. Configurar y ejecutar Java
+
+1. Abrir el proyecto en IntelliJ IDEA.
+2. Seleccionar el JDK.
+3. Marcar `src` como carpeta de código fuente.
+4. Agregar `postgresql-42.7.13.jar` como dependencia del módulo.
+5. Si la dependencia apunta a una ruta de otra computadora, seleccionar la ubicación local del archivo.
+6. Ejecutar `src/principal/Main.java`.
+
+## Uso
+
+### Usuario
+
+- Registrar una cuenta e iniciar sesión.
+- Registrar las mascotas.
+- Explorar los alojamientos y consultar sus características.
+- Solicitar una reserva.
+- Consultar el estado de la reserva y registrar los pagos correspondientes.
+
+### Cuidador
+
+- Administrar sus alojamientos.
+- Atender las solicitudes recibidas.
+- Consultar las reservas y la información de cuidado.
+- Gestionar el seguimiento de las estadías.
+
+### Administrador
+
+- Consultar los indicadores generales.
+- Revisar solicitudes y pagos.
+- Supervisar usuarios, cuidadores y alojamientos.
+- Generar reportes administrativos.
+
+## Organización del proyecto
+
+| Carpeta o archivo | Responsabilidad |
+|---|---|
+| `src/conexion/` | Conexión con PostgreSQL. |
+| `src/dao/` | Acceso a datos y servicio de correo. |
+| `src/modelo/` | Clases del modelo. |
+| `src/principal/` | Punto de entrada de la aplicación. |
+| `src/sesion/` | Gestión de la sesión. |
+| `src/vista/` | Pantallas y generación de PDF. |
+| `src/imagenes/` | Recursos gráficos. |
+| `database/hotel_mascotas.sql` | Estructura de la base de datos. |
+| `screenshots/` | Capturas de la aplicación. |
+
 ## Métricas de Progreso
 
 | Indicador | Valor |
 |---|---|
-| Commits totales | 13 |
+| Commits totales | 14 |
 | Issues cerrados / PRs fusionados | 0/0 |
 | Cobertura de pruebas | No medida |
-| Última actualización | 2026-12-15 |
+| Última actualización | 2026-09-08 |
 
-## Reflexión y Aprendizajes
+## Aprendizajes
 
-- **Habilidades desarrolladas:** Aprendí a conectar una aplicación Java con PostgreSQL mediante JDBC y a realizar operaciones de consulta, registro y actualización desde una interfaz gráfica. También reforcé el diseño de tablas y las relaciones entre entidades.
+### Habilidades desarrolladas
 
-- **Qué funcionó bien:** Organizar la información en tablas relacionadas permitió gestionar usuarios, mascotas, alojamientos y reservas. Las funciones y los triggers ayudaron a aplicar reglas y validar la información en la base de datos.
+Aprendí a conectar una aplicación Java con PostgreSQL mediante JDBC y a gestionar información desde una interfaz gráfica. También reforcé el diseño de tablas y las relaciones entre entidades.
 
-- **Qué se podría mejorar:** Mejoraría la separación entre la interfaz gráfica y las consultas SQL para facilitar el mantenimiento. También incorporaría pruebas y datos ficticios iniciales para comprobar el funcionamiento del sistema en otra computadora.
+### Qué funcionó bien
 
-- **Conceptos clave aplicados de la materia:** Apliqué el modelo relacional, claves primarias y foráneas, restricciones de integridad y consultas SQL. Utilicé funciones, triggers y transacciones para gestionar operaciones relacionadas con las reservas y los pagos.
+Organizar la información en tablas relacionadas permitió conectar usuarios, mascotas, alojamientos y reservas. Las funciones y los triggers ayudaron a aplicar reglas y validar operaciones desde la base de datos.
 
-- **Aprendizaje sobre respaldos:** Aprendí a diferenciar un respaldo completo de uno que contiene únicamente la estructura y a preparar una versión sin registros personales para compartir el proyecto.
+### Qué se podría mejorar
+
+Mejoraría la separación entre la interfaz gráfica y las consultas SQL. También incorporaría pruebas y datos ficticios iniciales para facilitar la ejecución del sistema en otra computadora.
+
+### Conceptos aplicados
+
+Modelo relacional, claves primarias y foráneas, restricciones de integridad, consultas SQL, funciones, triggers y transacciones.
+
+### Aprendizaje sobre respaldos
+
+Aprendí a diferenciar un respaldo completo de uno que contiene únicamente la estructura y a preparar una versión sin registros personales para compartir el proyecto.
+
+## Validación pendiente
+
+Comprobar la restauración del archivo SQL y la ejecución completa en una base de datos vacía.
+
+## Equipo de trabajo
+
+- [Alejandra Iturralde](https://github.com/AlejandraIturralde)
+
+---
+
+<div align="center">
+
+### Pet Home Boarding · Portafolio académico
+
+[Perfil de GitHub](https://github.com/AlejandraIturralde) · [Ver portafolio](https://alejandraiturralde.github.io/)
+
+</div>
